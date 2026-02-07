@@ -1,0 +1,200 @@
+{
+  "agent_name": "Job Matching Agent",
+  "agent_id": "6986f811a031e6710a7aba23",
+  "agent_purpose": "job_matching",
+  "description": "Response schema for Job Matching Agent with job matches, skill gap analysis, and chat responses",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "jobMatches": [
+        {
+          "title": "string",
+          "company": "string",
+          "location": "string",
+          "salary": "string",
+          "matchScore": "number",
+          "keySkillMatches": [
+            "string"
+          ],
+          "description": "string",
+          "requirements": "string",
+          "matchAnalysis": "string",
+          "applicationTips": "string"
+        }
+      ],
+      "skillGapAnalysis": {
+        "matchedSkills": [
+          "string"
+        ],
+        "missingSkills": [
+          "string"
+        ]
+      },
+      "chatResponse": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "jobMatches": [
+        {
+          "title": "Senior Full Stack Developer (React/Node.js)",
+          "company": "RemoteTech Solutions",
+          "location": "Remote",
+          "salary": "$130,000 - $145,000",
+          "matchScore": 95,
+          "keySkillMatches": [
+            "React",
+            "Node.js",
+            "Senior developer experience",
+            "REST APIs"
+          ],
+          "description": "Lead full-stack development on modern SaaS products. Collaborate in agile teams using React and Node.js, and mentor junior developers.",
+          "requirements": "5+ years experience with React and Node.js. Experience with cloud services (AWS/GCP), RESTful API design. Strong communication and leadership skills.",
+          "matchAnalysis": "This job is an excellent fit as your 5 years of experience in React and Node.js directly match the core tech stack. The salary and remote work requirements are aligned. Your Python experience adds extra value, and your seniority matches the leadership expectations.",
+          "applicationTips": "Highlight specific large-scale projects built with React/Node.js, and any experience mentoring or leading teams. Emphasize successful remote collaboration."
+        },
+        {
+          "title": "Senior Software Engineer - Python/Full Stack",
+          "company": "ScaleUp Technologies",
+          "location": "Remote",
+          "salary": "$125,000 - $150,000",
+          "matchScore": 90,
+          "keySkillMatches": [
+            "Python",
+            "React",
+            "Remote experience",
+            "Microservices"
+          ],
+          "description": "Design and build robust backend services and contribute to frontend features using React. Work directly with distributed teams worldwide.",
+          "requirements": "5+ years of Python development, exposure to modern JavaScript frameworks, experience developing scalable applications. Prior remote work preferred.",
+          "matchAnalysis": "Strong match\u2014your Python and React background fits perfectly, especially for a full stack role. The remote setting and salary are spot-on. Your Node.js skills are a plus for full stack contributions.",
+          "applicationTips": "Demonstrate ability to work independently and communicate challenges/solutions with remote teams. Provide examples of end-to-end system design using Python and React."
+        },
+        {
+          "title": "Remote Senior Frontend Engineer",
+          "company": "NextGen Apps",
+          "location": "Remote",
+          "salary": "$120,000 - $135,000",
+          "matchScore": 85,
+          "keySkillMatches": [
+            "React",
+            "JavaScript",
+            "UI/UX"
+          ],
+          "description": "Drive frontend architecture and implementation for web products with React. Collaborate with designers and backend engineers to deliver high-quality interfaces.",
+          "requirements": "5+ years in frontend development (React). Solid understanding of state management and responsive design. Familiarity with backend integration.",
+          "matchAnalysis": "Very strong React-focused match. While the core stack is frontend, your Node.js and Python experience differentiate you for complex integrations. The salary and remote setup fit your preferences.",
+          "applicationTips": "Share portfolio or code samples demonstrating advanced React/UI skills. Highlight collaboration with backend teams and UX attention."
+        }
+      ],
+      "skillGapAnalysis": {
+        "matchedSkills": [
+          "React",
+          "Node.js",
+          "Python",
+          "Full Stack Development",
+          "Remote Work",
+          "Senior Level Experience"
+        ],
+        "missingSkills": [
+          "Cloud Services (AWS/GCP)",
+          "Mentorship/Team Leadership",
+          "UI/UX Design (for certain roles)",
+          "Enterprise-scale system design (if not already present)"
+        ]
+      },
+      "chatResponse": "Based on your 5 years of experience in React, Node.js, and Python, I found several high-quality remote senior developer positions that closely match your skills and salary range. Roles at RemoteTech Solutions, ScaleUp Technologies, and NextGen Apps are especially recommended. To strengthen your applications, highlight leadership or mentorship experience, showcase complex full stack project examples, and mention any collaboration in remote or distributed teams. Let me know if you want more details about any listing or advice on optimizing your resume for these roles."
+    },
+    "metadata": {
+      "agent_name": "Job Matching Agent",
+      "timestamp": "2024-06-08T12:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:31:35.070769",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "jobMatches": [
+        {
+          "title": "Senior Full Stack Developer (React/Node.js)",
+          "company": "RemoteTech Solutions",
+          "location": "Remote",
+          "salary": "$130,000 - $145,000",
+          "matchScore": 95,
+          "keySkillMatches": [
+            "React",
+            "Node.js",
+            "Senior developer experience",
+            "REST APIs"
+          ],
+          "description": "Lead full-stack development on modern SaaS products. Collaborate in agile teams using React and Node.js, and mentor junior developers.",
+          "requirements": "5+ years experience with React and Node.js. Experience with cloud services (AWS/GCP), RESTful API design. Strong communication and leadership skills.",
+          "matchAnalysis": "This job is an excellent fit as your 5 years of experience in React and Node.js directly match the core tech stack. The salary and remote work requirements are aligned. Your Python experience adds extra value, and your seniority matches the leadership expectations.",
+          "applicationTips": "Highlight specific large-scale projects built with React/Node.js, and any experience mentoring or leading teams. Emphasize successful remote collaboration."
+        },
+        {
+          "title": "Senior Software Engineer - Python/Full Stack",
+          "company": "ScaleUp Technologies",
+          "location": "Remote",
+          "salary": "$125,000 - $150,000",
+          "matchScore": 90,
+          "keySkillMatches": [
+            "Python",
+            "React",
+            "Remote experience",
+            "Microservices"
+          ],
+          "description": "Design and build robust backend services and contribute to frontend features using React. Work directly with distributed teams worldwide.",
+          "requirements": "5+ years of Python development, exposure to modern JavaScript frameworks, experience developing scalable applications. Prior remote work preferred.",
+          "matchAnalysis": "Strong match\u2014your Python and React background fits perfectly, especially for a full stack role. The remote setting and salary are spot-on. Your Node.js skills are a plus for full stack contributions.",
+          "applicationTips": "Demonstrate ability to work independently and communicate challenges/solutions with remote teams. Provide examples of end-to-end system design using Python and React."
+        },
+        {
+          "title": "Remote Senior Frontend Engineer",
+          "company": "NextGen Apps",
+          "location": "Remote",
+          "salary": "$120,000 - $135,000",
+          "matchScore": 85,
+          "keySkillMatches": [
+            "React",
+            "JavaScript",
+            "UI/UX"
+          ],
+          "description": "Drive frontend architecture and implementation for web products with React. Collaborate with designers and backend engineers to deliver high-quality interfaces.",
+          "requirements": "5+ years in frontend development (React). Solid understanding of state management and responsive design. Familiarity with backend integration.",
+          "matchAnalysis": "Very strong React-focused match. While the core stack is frontend, your Node.js and Python experience differentiate you for complex integrations. The salary and remote setup fit your preferences.",
+          "applicationTips": "Share portfolio or code samples demonstrating advanced React/UI skills. Highlight collaboration with backend teams and UX attention."
+        }
+      ],
+      "skillGapAnalysis": {
+        "matchedSkills": [
+          "React",
+          "Node.js",
+          "Python",
+          "Full Stack Development",
+          "Remote Work",
+          "Senior Level Experience"
+        ],
+        "missingSkills": [
+          "Cloud Services (AWS/GCP)",
+          "Mentorship/Team Leadership",
+          "UI/UX Design (for certain roles)",
+          "Enterprise-scale system design (if not already present)"
+        ]
+      },
+      "chatResponse": "Based on your 5 years of experience in React, Node.js, and Python, I found several high-quality remote senior developer positions that closely match your skills and salary range. Roles at RemoteTech Solutions, ScaleUp Technologies, and NextGen Apps are especially recommended. To strengthen your applications, highlight leadership or mentorship experience, showcase complex full stack project examples, and mention any collaboration in remote or distributed teams. Let me know if you want more details about any listing or advice on optimizing your resume for these roles."
+    },
+    "metadata": {
+      "agent_name": "Job Matching Agent",
+      "timestamp": "2024-06-08T12:45:00Z"
+    }
+  },
+  "test_passed": true
+}

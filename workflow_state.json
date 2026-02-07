@@ -1,0 +1,28 @@
+{
+  "workflow_type": "single_agent",
+  "agents": {
+    "job_matching_agent": {
+      "agent_id": "6986f811a031e6710a7aba23",
+      "name": "Job Matching Agent",
+      "type": "single",
+      "description": "Analyzes uploaded resumes, processes job preferences, matches candidates to relevant positions, calculates compatibility scores, and answers questions about job opportunities",
+      "has_knowledge_base": true,
+      "rag_id": "6986f7fe60cd1fd2d988dd67",
+      "rag_name": "jobmatchknowledgebasec7bl",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "response_schema": "response_schemas/job_matching_agent_response.json"
+    }
+  },
+  "knowledge_bases": {
+    "jobmatch_knowledge_base": {
+      "rag_id": "6986f7fe60cd1fd2d988dd67",
+      "rag_name": "jobmatchknowledgebasec7bl",
+      "description": "Knowledge base for storing and retrieving candidate resumes and job listings for intelligent matching and analysis"
+    }
+  },
+  "created_at": "2026-02-07T00:00:00.000Z",
+  "status": "active"
+}

@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "job_matching_agent",
+      "type": "Agent",
+      "label": "Job Matching Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f811a031e6710a7aba23",
+      "agent_name": "Job Matching Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Job Matches & Analysis",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "job_matching_agent"
+    },
+    {
+      "source": "job_matching_agent",
+      "target": "output_node"
+    }
+  ]
+}
